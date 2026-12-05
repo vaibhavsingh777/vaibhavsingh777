@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vaibhavsingh777"><img src="https://www.gitskins.com/api/section/hero?username=vaibhavsingh777&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211859387%3Fv%3D4" alt="vaibhavsingh777 hero visual" /></a>
 </p>
 
-**Vaibhav Kumar Singh** · Frontend or full-stack engineer
+**Vaibhav Kumar Singh** · AI Engineer
 
 ## About
 
@@ -40,5 +40,3 @@ prefinal year @ IIT Bombay
 </p>
 
 <a href="https://github.com/vaibhavsingh777">GitHub</a>
-
-<p align="center"><sub>Vaibhav Kumar Singh · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-remix-ck3z">Recruiter-ready Remix</a> template by <a href="https://www.gitskins.com/creators/yousefi1989">@yousefi1989</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vaibhavsingh777">GitSkins</a></sub></p>
