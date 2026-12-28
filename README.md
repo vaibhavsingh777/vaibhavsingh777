@@ -27,5 +27,3 @@ I'm interested in computational chemistry, intelligent automation, quantitative 
 ---
 
 [LinkedIn](https://www.linkedin.com/in/vaibhavkumarsingh776/) · [Email](mailto:vaibhavworkiitb@gmail.com) · [GitHub](https://github.com/vaibhavsingh777)
-
-I'd keep your profile this clean. Skip the follower counts, contribution statistics, animated banners and excessive badges. Your projects and interdisciplinary background are much stronger selling points.
