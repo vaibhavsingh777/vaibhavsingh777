@@ -1,40 +1,31 @@
-## Profile snapshot
+# Hi, I'm Vaibhav 👋
 
+Pre-final year undergraduate at **IIT Bombay**, majoring in Chemistry with minors in Computer Science and Digital Health.
 
+I build machine learning systems, AI agents and software tools. I'm particularly interested in computer vision, AI for science and understanding why models fail outside controlled environments.
 
-**Vaibhav Kumar Singh** · AI Engineer
+Currently exploring opportunities in **ML Engineering, Applied AI and Software Engineering**.
 
-## About
+### Selected projects
 
-prefinal year @ IIT Bombay
+- **[PlantDx](https://github.com/vaibhavsingh777/e2emls)** — Plant disease classification, distribution shift, model calibration and inference optimisation.
+- **[Socratic Tutor](https://github.com/vaibhavsingh777/Agenticai)** — A multi-agent tutoring system using LangGraph, retrieval-augmented generation and misconception detection.
+- **[Vision Meets Language](https://github.com/vaibhavsingh777/SOC_multimodal_transformer-24b2725)** — Building multimodal transformers and exploring contrastive learning from scratch.
+- **[LeetCode Extension](https://github.com/vaibhavsingh777/leetcode-ext)** — Browser extension for LeetCode.
 
-- 📍 Based in **Powai, Mumbai, India**
-- 🏢 Working at **IIT Bombay**
-- 👥 **0** followers · **6** following
+### Tech stack
 
-## Proof at a glance
+**Languages** · Python, C++, JavaScript, SQL  
+**Machine Learning** · PyTorch, scikit-learn, Transformers, OpenCV  
+**Applied AI** · LangGraph, LangChain, FAISS, RAG  
+**Engineering** · FastAPI, Docker, Git, ONNX Runtime
 
-<table>
-<tr><td align="center"><b>23</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>520</b><br/><sub>contributions</sub></td></tr>
-</table>
+### Beyond code
 
-## Core toolkit
+I'm interested in computational chemistry, intelligent automation, quantitative research and the intersection of AI with physical sciences.
 
-`Jupyter Notebook` ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) `Dockerfile` ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) `Standard ML`
+---
 
-## Selected work
+[LinkedIn](https://www.linkedin.com/in/vaibhavkumarsingh776/) · [Email](mailto:vaibhavworkiitb@gmail.com) · [GitHub](https://github.com/vaibhavsingh777)
 
-- **[vaibhavsingh777](https://github.com/vaibhavsingh777/vaibhavsingh777)** — This repository stores the source code for my portfolio website which I am going to use for external apping. · ⭐ 0
-- **[leetcode-ext](https://github.com/vaibhavsingh777/leetcode-ext)** — Featured public work · ⭐ 0
-- **[e2emls](https://github.com/vaibhavsingh777/e2emls)** — Featured public work · ⭐ 0
-- **[dossier_ode](https://github.com/vaibhavsingh777/dossier_ode)** — this stores the source code for the dossier section of ode · ⭐ 0
-- **[Agenticai](https://github.com/vaibhavsingh777/Agenticai)** — stores my code from agentic ai learnerspace 2026 · ⭐ 0
-- **[leetcode](https://github.com/vaibhavsingh777/leetcode)** — A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0) · ⭐ 0
-
-## Let’s connect
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=vaibhavsingh777&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211859387%3Fv%3D4" alt="vaibhavsingh777 social visual" />
-</p>
-
-<a href="https://github.com/vaibhavsingh777">GitHub</a>
+I'd keep your profile this clean. Skip the follower counts, contribution statistics, animated banners and excessive badges. Your projects and interdisciplinary background are much stronger selling points.
