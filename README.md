@@ -1,8 +1,6 @@
 ## Profile snapshot
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vaibhavsingh777"><img src="https://www.gitskins.com/api/section/hero?username=vaibhavsingh777&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211859387%3Fv%3D4" alt="vaibhavsingh777 hero visual" /></a>
-</p>
+
 
 **Vaibhav Kumar Singh** · AI Engineer
 
