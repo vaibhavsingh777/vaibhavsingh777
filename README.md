@@ -22,7 +22,7 @@ Currently exploring opportunities in **ML Engineering, Applied AI and Software E
 
 ### Beyond code
 
-I'm interested in computational chemistry, intelligent automation, quantitative research and the intersection of AI with physical sciences.
+I'm an avid singer and I play sports too. I love playing hockey on weekends and lawn tennis, and table tennis in my hostel at 2 am in the night lol.
 
 ---
 
